@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HealthHub digital healthcare frontend demonstration."
+    />
+    <title>Find Care | HealthHub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient a"></div>
+    <div class="ambient b"></div>
+    <div class="topline">
+      <div class="container">
+        <span><i class="status-dot"></i>Your digital health companion</span
+        ><span>Educational demo · Not an NHS service</span>
+      </div>
+    </div>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark"
+            ><svg viewBox="0 0 48 48">
+              <path
+                d="M24 41S5 30 5 16.8C5 7 17.2 3.7 24 13c6.8-9.3 19-6 19 3.8C43 30 24 41 24 41Z"
+                fill="currentColor"
+              />
+              <path
+                d="M11 24h8l4-8 5.3 16 4-8H38"
+                fill="none"
+                stroke="white"
+                stroke-width="2.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg></span
+          ><span>Health<span>Hub</span><small>CARE, CONNECTED.</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="mainNav" aria-label="Main navigation">
+          <a class="nav-link" data-page="home" href="index.html">Home</a
+          ><a class="nav-link" data-page="dashboard" href="dashboard.html"
+            >Dashboard</a
+          ><a class="nav-link" data-page="appointments" href="appointments.html"
+            >Appointments</a
+          ><a class="nav-link" data-page="directory" href="directory.html"
+            >Find care</a
+          ><a class="nav-link" data-page="waiting" href="waiting.html"
+            >Wait times</a
+          ><a class="nav-link" data-page="assistant" href="assistant.html"
+            >Health assistant</a
+          ><a class="nav-cta" href="dashboard.html">My HealthHub ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="eyebrow">EXPLORE YOUR OPTIONS</div>
+          <h1 class="page-title">
+            Care that fits<br /><span>your needs.</span>
+          </h1>
+          <p class="lead">
+            Explore example healthcare service categories. Contact a real
+            provider directly to confirm availability and eligibility.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <input
+            class="search-input"
+            id="serviceSearch"
+            type="search"
+            placeholder="Search healthcare services..."
+            aria-label="Search services"
+            style="max-width: 390px; margin-bottom: 22px"
+          />
+          <div class="service-grid" id="serviceGrid">
+            <article
+              class="service-card"
+              data-name="general practice gp family doctor"
+            >
+              <div class="service-art">✚</div>
+              <div class="service-body">
+                <small>PRIMARY CARE</small>
+                <h3>General practice</h3>
+                <p>
+                  Learn about GP services in everyday healthcare and advice.
+                </p>
+                <button class="save" data-save="General practice">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+            <article class="service-card" data-name="pharmacy medicine advice">
+              <div class="service-art">⚕</div>
+              <div class="service-body">
+                <small>PRIMARY CARE</small>
+                <h3>Pharmacy</h3>
+                <p>
+                  Explore how pharmacists can help with medicines and common
+                  concerns.
+                </p>
+                <button class="save" data-save="Pharmacy">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+            <article class="service-card" data-name="dental dentist oral teeth">
+              <div class="service-art">✧</div>
+              <div class="service-body">
+                <small>SPECIALIST CARE</small>
+                <h3>Dental care</h3>
+                <p>
+                  Find out about routine dental care and maintaining oral
+                  health.
+                </p>
+                <button class="save" data-save="Dental care">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+            <article
+              class="service-card"
+              data-name="mental wellbeing talking support"
+            >
+              <div class="service-art">♡</div>
+              <div class="service-body">
+                <small>WELLBEING</small>
+                <h3>Mental wellbeing</h3>
+                <p>
+                  Discover general information about emotional wellbeing and
+                  support.
+                </p>
+                <button class="save" data-save="Mental wellbeing">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+            <article class="service-card" data-name="eye optician vision">
+              <div class="service-art">◉</div>
+              <div class="service-body">
+                <small>SPECIALIST CARE</small>
+                <h3>Eye care</h3>
+                <p>
+                  Explore routine eye examinations and general vision-care
+                  information.
+                </p>
+                <button class="save" data-save="Eye care">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+            <article
+              class="service-card"
+              data-name="healthy living lifestyle activity"
+            >
+              <div class="service-art">❋</div>
+              <div class="service-body">
+                <small>WELLBEING</small>
+                <h3>Healthy living</h3>
+                <p>
+                  Explore everyday habits that can support general health and
+                  wellbeing.
+                </p>
+                <button class="save" data-save="Healthy living">
+                  ♡ Save service
+                </button>
+              </div>
+            </article>
+          </div>
+          <p id="noResults" class="muted" hidden>No matching services found.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="brand" href="index.html"
+              ><span class="brand-mark">♥</span
+              ><span
+                >Health<span>Hub</span><small>CARE, CONNECTED.</small></span
+              ></a
+            >
+            <p>
+              A student frontend project exploring how digital tools could make
+              healthcare information easier to navigate.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="dashboard.html">Dashboard</a
+            ><a href="appointments.html">Appointments</a
+            ><a href="directory.html">Find care</a
+            ><a href="waiting.html">Wait times</a>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <a href="assistant.html">Health assistant</a
+            ><a
+              href="https://www.nhs.uk/live-well/"
+              target="_blank"
+              rel="noopener"
+              >NHS Live Well ↗</a
+            ><a href="https://www.nhs.uk/" target="_blank" rel="noopener"
+              >NHS website ↗</a
+            >
+          </div>
+          <div class="footer-col">
+            <h4>Project information</h4>
+            <p>✉ hello@healthhub-demo.example</p>
+            <p>⌖ United Kingdom · Educational demo</p>
+            <p>◷ Available online, anytime</p>
+          </div>
+        </div>
+        <div class="footer-note">
+          <b>Health information notice</b>
+          <p>
+            HealthHub is a fictional educational frontend demonstration. It is
+            not affiliated with or endorsed by the NHS, does not provide medical
+            services, and does not connect to real patient records, clinicians
+            or appointment systems. Do not enter sensitive personal or medical
+            information.
+          </p>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> HealthHub · Student project</span
+          ><span>Made for learning and innovation</span>
+        </div>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+    <script>
+      document
+        .querySelector('[data-page="directory"]')
+        ?.classList.add("active");
+    </script>
+  </body>
+</html>
